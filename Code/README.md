@@ -1,5 +1,13 @@
 ## LBEM ESP32C6 SX1262 LoRa IoT Battery Energy Monitor
 
+<!-- ditronix-code-index -->
+## Example index
+
+Read the chosen example’s README, configuration and source header before building or flashing. Match its board or hardware revision, dependencies, upload port and serial settings to your setup.
+
+This folder currently contains documentation. There are no example source files in this folder.
+<!-- /ditronix-code-index -->
+
 ------------
 
 This folder contains Example Source Code.
@@ -132,4 +140,3 @@ Electronics Engineer | Software Developer | R&D Support | RF Engineering | Produ
 Life is one long exciting learning curve, help others by setting the seed to knowledge.
 
 ![DitroniX Supporting STEM](https://hackster.imgix.net/uploads/attachments/1606838/stem_ambassador_-_100_volunteer_badge_edxfxlrfbc1_bjdqharfoe1_xbqi2KUcri.png?auto=compress%2Cformat&w=540&fit=max)
-
