@@ -7,7 +7,7 @@ Use this folder to explore the code and firmware for **LBEM LoRa Battery Energy 
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Project overview](https://docs.ditronix.net/projects/lbem/) · [GitHub Wiki](https://github.com/DitroniX/LBEM-LoRa-IoT-Battery-Energy-Monitor/wiki) · [Discussions](https://github.com/DitroniX/LBEM-LoRa-IoT-Battery-Energy-Monitor/discussions)
+[Project overview](https://docs.ditronix.net/projects/lbem/) · [GitHub Wiki](https://github.com/DitroniX/LBEM-LoRa-IoT-Battery-Energy-Monitor/wiki) · [Board updates (GitHub Wiki)](https://github.com/DitroniX/LBEM-LoRa-IoT-Battery-Energy-Monitor/wiki/Updates) · [Discussions](https://github.com/DitroniX/LBEM-LoRa-IoT-Battery-Energy-Monitor/discussions)
 <!-- /ditronix-guide-links -->
 
 <!-- ditronix-code-index -->

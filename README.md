@@ -5,7 +5,7 @@
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Project overview](https://docs.ditronix.net/projects/lbem/) · [Code docs](https://docs.ditronix.net/code/LBEM-LoRa-IoT-Battery-Energy-Monitor/) · [GitHub Wiki](https://github.com/DitroniX/LBEM-LoRa-IoT-Battery-Energy-Monitor/wiki) · [Discussions](https://github.com/DitroniX/LBEM-LoRa-IoT-Battery-Energy-Monitor/discussions)
+[Project overview](https://docs.ditronix.net/projects/lbem/) · [Code docs](https://docs.ditronix.net/code/LBEM-LoRa-IoT-Battery-Energy-Monitor/) · [GitHub Wiki](https://github.com/DitroniX/LBEM-LoRa-IoT-Battery-Energy-Monitor/wiki) · [Board updates (GitHub Wiki)](https://github.com/DitroniX/LBEM-LoRa-IoT-Battery-Energy-Monitor/wiki/Updates) · [Discussions](https://github.com/DitroniX/LBEM-LoRa-IoT-Battery-Energy-Monitor/discussions)
 <!-- /ditronix-guide-links -->
 
 **New Project Placeholder**
