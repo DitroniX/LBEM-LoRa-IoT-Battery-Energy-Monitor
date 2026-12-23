@@ -1,5 +1,15 @@
 ## LBEM ESP32C6 SX1262 LoRa IoT Battery Energy Monitor
 
+<!-- ditronix-code-introduction -->
+Use this folder to explore the code and firmware for **LBEM LoRa Battery Energy Monitor**. Choose an example for your hardware, read its README, and check its dependencies and configuration before building or uploading.
+<!-- /ditronix-code-introduction -->
+
+<!-- ditronix-guide-links -->
+## Find a guide
+
+[Project overview](https://docs.ditronix.net/projects/lbem/) · [GitHub Wiki](https://github.com/DitroniX/LBEM-LoRa-IoT-Battery-Energy-Monitor/wiki) · [Discussions](https://github.com/DitroniX/LBEM-LoRa-IoT-Battery-Energy-Monitor/discussions)
+<!-- /ditronix-guide-links -->
+
 <!-- ditronix-code-index -->
 ## Example index
 
@@ -161,4 +171,3 @@ This tree lists the firmware and example areas in this repository.
 ```text
 Code/
 ```
-

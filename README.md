@@ -2,6 +2,12 @@
 
 **Supporting STEM Electronic Internet of Things & Home Automation Technology for Smart Energy Monitoring**
 
+<!-- ditronix-guide-links -->
+## Find a guide
+
+[Project overview](https://docs.ditronix.net/projects/lbem/) · [Code docs](https://docs.ditronix.net/code/LBEM-LoRa-IoT-Battery-Energy-Monitor/) · [GitHub Wiki](https://github.com/DitroniX/LBEM-LoRa-IoT-Battery-Energy-Monitor/wiki) · [Discussions](https://github.com/DitroniX/LBEM-LoRa-IoT-Battery-Energy-Monitor/discussions)
+<!-- /ditronix-guide-links -->
+
 **New Project Placeholder**
 
 ## **Purchase**
