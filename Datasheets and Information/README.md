@@ -22,3 +22,17 @@ This folder contains applicable datasheets and design information.
 ---
 
 DitroniX · STEM technology for the community · LBEM LoRa Battery Energy Monitor
+
+<!-- ditronix-image-thumbnails -->
+## Image previews
+
+Select a thumbnail or filename to view the original image.
+
+| Preview | Preview | Preview |
+| --- | --- | --- |
+| [<img src="LoRa%20Logo%20DX.png" alt="LoRa Logo DX" width="180" loading="lazy">](LoRa%20Logo%20DX.png)<br>[LoRa Logo DX.png](LoRa%20Logo%20DX.png) | [<img src="LoRa%20Logo.png" alt="LoRa Logo" width="180" loading="lazy">](LoRa%20Logo.png)<br>[LoRa Logo.png](LoRa%20Logo.png) |  |
+<!-- /ditronix-image-thumbnails -->
+
+---
+
+DitroniX Ltd · [ditronix.net](https://ditronix.net)
